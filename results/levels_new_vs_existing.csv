@@ -1,0 +1,15 @@
+district,apartment_type,period,price_m2_mn_mnt,price_m2_year_ago_mn_mnt,raw_yoy_pct
+Bayangol,existing,2026-10,4.33,4.1,5.61
+Bayanzurkh,existing,2026-10,4.64,4.32,7.407
+Chingeltei,existing,2026-10,5.61,5.62,-0.178
+Khan-Uul,existing,2026-10,5.43,5.37,1.117
+Songinokhairkhan,existing,2026-10,3.32,3.34,-0.599
+Sukhbaatar,existing,2026-10,5.97,5.68,5.106
+UB_total,existing,2026-10,4.94,4.78,3.347
+Bayangol,new,2026-10,4.67,4.77,-2.096
+Bayanzurkh,new,2026-10,4.64,4.54,2.203
+Chingeltei,new,2026-10,4.15,4.8,-13.542
+Khan-Uul,new,2026-10,4.83,4.82,0.207
+Songinokhairkhan,new,2026-10,3.65,3.54,3.107
+Sukhbaatar,new,2026-10,5.5,5.73,-4.014
+UB_total,new,2026-10,4.83,4.87,-0.821

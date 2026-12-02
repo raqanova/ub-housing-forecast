@@ -1,0 +1,5 @@
+apartment_type,growth_target,origin,target_period,last_12m_growth_pct,w_persist,growth_pct,growth_lo80,growth_hi80,price_m2_latest_period,price_m2_latest_mn_mnt,implied_price_m2_mn_mnt,implied_price_m2_lo80_mn_mnt,implied_price_m2_hi80_mn_mnt,n_backtest,bt_first_origin,rmse_blend,rmse_persist,rmse_longrun,rmse_naive
+new,NSO y/y index (preferred),2026-10,2027-10,4.9,0.5,5.503,1.663,10.868,2026-10,4.83,5.096,4.91,5.355,46,2022-01,3.483,5.121,4.643,10.12
+new,raw avg price/m2,2026-10,2027-10,-0.821,0.4,3.28,-3.742,9.074,2026-10,4.83,4.988,4.649,5.268,33,2023-02,5.318,6.431,5.646,10.192
+existing,NSO y/y index (preferred),2026-10,2027-10,7.3,0.3,6.465,-0.975,15.443,2026-10,4.94,5.259,4.892,5.703,46,2022-01,6.265,9.007,5.7,11.099
+existing,raw avg price/m2,2026-10,2027-10,3.347,0.7,4.168,-5.872,13.602,2026-10,4.94,5.146,4.65,5.612,33,2023-02,7.33,6.239,8.317,13.697

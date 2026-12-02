@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+
+# Raw API responses are large and can be downloaded again with fetch_data.py.
+# The tidy CSVs next to them are kept.
+data/raw/*.json
+
+# NSO table index, rebuilt with crawl_pxweb.py
+data/meta/
+
+# Scraped unegui.mn listings are not published (see README)
+data/listings/
+
+# Built from individual listings, kept local only
+scripts/scrape_unegui.py
+results/listings_map.html

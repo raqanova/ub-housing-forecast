@@ -1,0 +1,9 @@
+model,cv,cv_mae_log,cv_mae_approx_pct,cv_mae_mn_mnt_per_m2,n,folds
+OLS linear distance + district,random,0.202,22.3863,1.0956,2836,5
+OLS linear distance + district,grouped_by_building,0.2046,22.7078,1.1106,2836,5
+OLS piecewise distance,random,0.2051,22.7603,1.1163,2836,5
+OLS piecewise distance,grouped_by_building,0.2067,22.9641,1.125,2836,5
+gradient boosting,random,0.1024,10.7879,0.5399,2836,5
+gradient boosting,grouped_by_building,0.1104,11.6698,0.5904,2836,5
+median of training set,random,0.2605,29.764,1.3705,2836,5
+median of training set,grouped_by_building,0.2611,29.8346,1.3729,2836,5
