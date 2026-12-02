@@ -5,6 +5,7 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 *.log
+*.ini
 
 # Raw API responses are large and can be downloaded again with fetch_data.py.
 # The tidy CSVs next to them are kept.
